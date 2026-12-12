@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abee9cf772b86324ea83fc4e37dfd15c, type: 3}
+  m_Name: Wave 2
+  m_EditorClassIdentifier: Assembly-CSharp::WaveData
+  groups:
+  - enemyPrefab: {fileID: 4111033481612976957, guid: 596ac7f0f107f6343a38f1dc455e8a76, type: 3}
+    count: 5
+  - enemyPrefab: {fileID: 7715985558647349145, guid: a150cc3780e18184cb0a1a4f36118e89, type: 3}
+    count: 1
+  spawnInterval: 1

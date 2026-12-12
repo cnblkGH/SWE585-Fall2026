@@ -1,0 +1,116 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb759560f85d5e94aac9f0566831454c, type: 3}
+  m_Name: SoundLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::SoundLibrary
+  entries:
+  - id: 0
+    clips:
+    - {fileID: 8300000, guid: 5920159c0f288cb4e89d1d9bb1d618cc, type: 3}
+    volume: 0.6
+    pitchRange: {x: 0.92, y: 1.08}
+    spatialBlend: 1
+  - id: 1
+    clips:
+    - {fileID: 8300000, guid: 0459f08dfd1825945871f994f5d5213c, type: 3}
+    volume: 0.5
+    pitchRange: {x: 0.92, y: 1.08}
+    spatialBlend: 1
+  - id: 2
+    clips:
+    - {fileID: 8300000, guid: fabfd698faecdea49bb6789b953726d2, type: 3}
+    volume: 0.8
+    pitchRange: {x: 0.92, y: 1.08}
+    spatialBlend: 1
+  - id: 3
+    clips:
+    - {fileID: 8300000, guid: 9272da21ec59cec4bbb37e720434d548, type: 3}
+    volume: 0.35
+    pitchRange: {x: 1, y: 1}
+    spatialBlend: 1
+  - id: 4
+    clips:
+    - {fileID: 8300000, guid: 458173d1f95b2b04b8bbc794031eb2ad, type: 3}
+    - {fileID: 8300000, guid: 3c8d289d611a2c244ace2cf25c39e068, type: 3}
+    - {fileID: 8300000, guid: 6d80941b20a6f1949bd2434d08c0b2c1, type: 3}
+    volume: 0.8
+    pitchRange: {x: 0.92, y: 1.08}
+    spatialBlend: 1
+  - id: 5
+    clips:
+    - {fileID: 8300000, guid: 3ea8152dde78d29498503efe56330325, type: 3}
+    - {fileID: 8300000, guid: af4e3cc0707bff54fb9bf9558b425bbb, type: 3}
+    - {fileID: 8300000, guid: b8014eaf12cbc574a94ccd97bf2444d2, type: 3}
+    volume: 0.9
+    pitchRange: {x: 0.92, y: 1.08}
+    spatialBlend: 1
+  - id: 6
+    clips:
+    - {fileID: 8300000, guid: 43e1e7b805790fd488465188e8538ddc, type: 3}
+    - {fileID: 8300000, guid: 7ec198ce86b890f4fae5490043cbf4a7, type: 3}
+    volume: 0.8
+    pitchRange: {x: 0.92, y: 1.08}
+    spatialBlend: 1
+  - id: 7
+    clips:
+    - {fileID: 8300000, guid: 962f88bac64ce0c49b58503b009d46e3, type: 3}
+    volume: 0.8
+    pitchRange: {x: 0.92, y: 1.08}
+    spatialBlend: 1
+  - id: 8
+    clips:
+    - {fileID: 8300000, guid: a24d20a48627db64ab58d3f24a3ba657, type: 3}
+    volume: 0.7
+    pitchRange: {x: 1, y: 1}
+    spatialBlend: 0
+  - id: 9
+    clips:
+    - {fileID: 8300000, guid: efeed7b7749817d4795462466177cff0, type: 3}
+    volume: 0.8
+    pitchRange: {x: 1, y: 1}
+    spatialBlend: 0
+  - id: 10
+    clips:
+    - {fileID: 8300000, guid: 72f752e874f2fee41bdfe31969be4fb5, type: 3}
+    volume: 1
+    pitchRange: {x: 0.92, y: 1.08}
+    spatialBlend: 1
+  - id: 11
+    clips:
+    - {fileID: 8300000, guid: 80cd832eb68acbe43be51b298c19d609, type: 3}
+    volume: 0.7
+    pitchRange: {x: 0.92, y: 1.08}
+    spatialBlend: 1
+  - id: 12
+    clips:
+    - {fileID: 8300000, guid: e1fb9426281531542b9971333f2eaf25, type: 3}
+    volume: 0.7
+    pitchRange: {x: 0.92, y: 1.08}
+    spatialBlend: 1
+  - id: 13
+    clips:
+    - {fileID: 8300000, guid: 83b527b65035f6b47adb54bb5122e662, type: 3}
+    volume: 0.6
+    pitchRange: {x: 1, y: 1}
+    spatialBlend: 0
+  - id: 14
+    clips:
+    - {fileID: 8300000, guid: b5f4999f84cc2864d9244ace517faf70, type: 3}
+    volume: 0.7
+    pitchRange: {x: 1, y: 1}
+    spatialBlend: 0
+  - id: 15
+    clips:
+    - {fileID: 8300000, guid: 4a5b4938530f90c4a9bfa699b199682a, type: 3}
+    volume: 0.7
+    pitchRange: {x: 1, y: 1}
+    spatialBlend: 0
